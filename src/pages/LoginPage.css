@@ -1,0 +1,390 @@
+/* ---------- LoginPage exact styles (scoped to .login-page) ---------- */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--cream);
+  color: var(--charcoal);
+}
+
+.login-page header {
+  padding: .9em 2.5em;
+  border-bottom: 1px solid var(--line);
+  background: rgba(245, 238, 226, .92);
+}
+
+.login-page .logo {
+  font-family: var(--display);
+  font-size: 1.55rem;
+  letter-spacing: .02em;
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.login-page .logo small {
+  font-family: var(--body);
+  font-size: .54rem;
+  letter-spacing: .32em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-top: .3em;
+}
+
+.login-page main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2em 1.5em;
+}
+
+.login-page .auth-card {
+  width: 100%;
+  max-width: 440px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.75em 2.3em 1.65em;
+  transition: max-width .25s ease;
+}
+
+.login-page .auth-card.auth-card--wide {
+  max-width: 750px;
+  padding: 1.5em 2.3em 1.4em;
+}
+
+.login-page .eyebrow {
+  font-size: .68rem;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  color: var(--olive-deep);
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  justify-content: center;
+  margin-bottom: .5em;
+}
+
+.login-page .eyebrow::before,
+.login-page .eyebrow::after {
+  content: '';
+  width: 22px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.login-page .auth-card h1 {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: .15em;
+}
+
+.login-page .auth-card > p.sub,
+.login-page .form-panel > p.sub {
+  text-align: center;
+  color: var(--taupe);
+  font-size: .86rem;
+  margin-bottom: 1.15em;
+}
+
+.login-page .tabs {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 1.25em;
+}
+
+.login-page .tab {
+  flex: 1;
+  text-align: center;
+  padding: .62em 0;
+  font-size: .76rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: var(--taupe);
+  border: none;
+  border-bottom: 2px solid transparent;
+  transition: .3s ease;
+  background: none;
+  font-family: var(--body);
+}
+
+.login-page .tab.active {
+  color: var(--charcoal);
+  border-bottom-color: var(--gold);
+}
+
+/* Two-column layout for Sign Up */
+.login-page .reg-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .85em 2em;
+  margin-bottom: .75em;
+}
+
+.login-page .reg-grid .field {
+  margin-bottom: 0;
+}
+
+.login-page .field {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 1.05em;
+  padding-bottom: .3em;
+  position: relative;
+}
+
+.login-page .field.field--error {
+  border-bottom-color: #B23A3A;
+}
+
+.login-page .field label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: .65rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-bottom: .32em;
+}
+
+.login-page .field-verified-tag {
+  color: var(--olive-deep);
+  font-weight: 500;
+  letter-spacing: .08em;
+}
+
+.login-page .field input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: none;
+  font-family: var(--body);
+  font-size: .9rem;
+  color: var(--charcoal);
+  padding: .28em 0;
+}
+
+.login-page .field input::placeholder {
+  color: #B9AF97;
+}
+
+.login-page .field input:disabled {
+  opacity: .75;
+  cursor: default;
+}
+
+.login-page .input-action-row {
+  display: flex;
+  align-items: center;
+  gap: .5em;
+}
+
+.login-page .input-action-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.login-page .otp-action-btn {
+  flex-shrink: 0;
+  background: transparent;
+  border: 1px solid var(--charcoal);
+  color: var(--charcoal);
+  font-family: var(--body);
+  font-size: .64rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: .42em .78em;
+  cursor: pointer;
+  transition: .25s ease;
+  white-space: nowrap;
+}
+
+.login-page .otp-action-btn:hover:not(:disabled) {
+  background: var(--charcoal);
+  color: var(--cream);
+}
+
+.login-page .otp-action-btn.verified {
+  background: var(--olive-deep);
+  border-color: var(--olive-deep);
+  color: var(--cream);
+}
+
+.login-page .otp-action-btn:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.login-page .field-error {
+  font-size: .71rem;
+  color: #B23A3A;
+  margin-top: .22em;
+  line-height: 1.25;
+}
+
+.login-page .field-hint {
+  font-size: .71rem;
+  color: var(--olive-deep);
+  margin-top: .22em;
+  line-height: 1.25;
+}
+
+.login-page .pw-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.login-page .pw-wrap input {
+  padding-right: 2.1em;
+}
+
+.login-page .pw-toggle {
+  position: absolute;
+  right: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--taupe);
+  padding: .2em;
+  display: flex;
+  align-items: center;
+}
+
+.login-page .pw-toggle:hover {
+  color: var(--charcoal);
+}
+
+.login-page .pw-toggle svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+
+.login-page .form-panel {
+  display: none;
+}
+
+.login-page .form-panel.active {
+  display: block;
+}
+
+.login-page .row-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .78rem;
+  color: var(--taupe);
+  margin: -.1em 0 1.15em;
+}
+
+.login-page .row-between a {
+  color: var(--olive-deep);
+}
+
+.login-page .row-between a:hover {
+  color: var(--gold);
+}
+
+.login-page .checkbox-wrap {
+  margin-bottom: .9em;
+}
+
+.login-page .checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  font-size: .8rem;
+  color: var(--taupe);
+  cursor: pointer;
+}
+
+.login-page .btn-submit {
+  width: 100%;
+  font-family: var(--body);
+  font-size: .76rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  padding: .88em;
+  border: 1px solid var(--charcoal);
+  background: var(--charcoal);
+  color: var(--cream);
+  cursor: pointer;
+  transition: .35s ease;
+}
+
+.login-page .btn-submit:hover {
+  background: var(--olive-deep);
+  border-color: var(--olive-deep);
+}
+
+.login-page .btn-submit:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.login-page .form-msg {
+  text-align: center;
+  font-size: .8rem;
+  margin-top: .75em;
+  color: var(--olive-deep);
+  display: none;
+}
+
+.login-page .form-msg.show {
+  display: block;
+}
+
+.login-page .switch-line {
+  text-align: center;
+  font-size: .82rem;
+  color: var(--taupe);
+  margin-top: 1.05em;
+}
+
+.login-page .switch-line button {
+  background: none;
+  border: none;
+  color: var(--olive-deep);
+  cursor: pointer;
+  font-family: var(--body);
+  font-size: .82rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.login-page .back-home {
+  display: block;
+  text-align: center;
+  margin-top: .85em;
+  font-size: .7rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--taupe);
+}
+
+.login-page .back-home:hover {
+  color: var(--gold);
+}
+
+@media (max-width: 720px) {
+  .login-page .reg-grid {
+    grid-template-columns: 1fr;
+    gap: .85em;
+  }
+  .login-page .auth-card,
+  .login-page .auth-card.auth-card--wide {
+    padding: 1.6em 1.4em 1.5em;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-page header {
+    padding: .85em 1.4em;
+  }
+}

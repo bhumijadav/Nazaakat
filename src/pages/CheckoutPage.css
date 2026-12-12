@@ -1,0 +1,424 @@
+/* ---------- CheckoutPage exact styles (scoped to .checkout-page) ---------- */
+
+.checkout-page {
+  background: var(--cream);
+  color: var(--charcoal);
+  min-height: 100vh;
+}
+
+.checkout-page header {
+  padding: 1.3em 2.5em;
+  border-bottom: 1px solid var(--line);
+  background: rgba(245, 238, 226, .92);
+}
+
+.checkout-page .logo {
+  font-family: var(--display);
+  font-size: 1.6rem;
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.checkout-page .logo small {
+  font-family: var(--body);
+  font-size: .56rem;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-top: .32em;
+}
+
+.checkout-page main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.6em 2em 5em;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3.5em;
+}
+
+@media (max-width: 860px) {
+  .checkout-page main {
+    grid-template-columns: 1fr;
+    padding: 1.8em 1.2em 4em;
+    gap: 2.2em;
+  }
+}
+
+.checkout-page h2 {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 1.4rem;
+  margin-bottom: 1em;
+}
+
+.checkout-page .field {
+  margin-bottom: 1.1em;
+}
+
+.checkout-page .field label {
+  display: block;
+  font-size: .68rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-bottom: .5em;
+}
+
+.checkout-page .field input,
+.checkout-page .field select {
+  width: 100%;
+  padding: .85em 1em;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  font-family: var(--body);
+  font-size: .92rem;
+  color: var(--charcoal);
+  outline: none;
+}
+
+.checkout-page .field input:focus,
+.checkout-page .field select:focus {
+  border-color: var(--gold);
+}
+
+.checkout-page .row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+}
+
+.checkout-page .row-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1em;
+}
+
+@media (max-width: 480px) {
+  .checkout-page .row-2,
+  .checkout-page .row-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.checkout-page .pay-options {
+  display: flex;
+  flex-direction: column;
+  gap: .9em;
+  margin-bottom: 1.6em;
+}
+
+.checkout-page .pay-option {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.1em 1.3em;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  cursor: pointer;
+  background: var(--paper);
+  position: relative;
+}
+
+.checkout-page .pay-option.selected {
+  border-color: var(--gold);
+  background: var(--cream-deep);
+}
+
+.checkout-page .pay-option.disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.checkout-page .pay-option input {
+  accent-color: var(--charcoal);
+  width: 18px;
+  height: 18px;
+}
+
+.checkout-page .pay-option .pay-label {
+  font-size: .95rem;
+  color: var(--charcoal);
+}
+
+.checkout-page .pay-option .pay-tag {
+  margin-left: auto;
+  font-size: .62rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  background: var(--olive-deep);
+  color: var(--cream);
+  padding: .3em .7em;
+  border-radius: 20px;
+}
+
+.checkout-page .summary-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.6em 1.7em;
+  position: sticky;
+  top: 1.5em;
+}
+
+.checkout-page .summary-item {
+  display: flex;
+  gap: .9em;
+  padding: .9em 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.checkout-page .summary-item img {
+  width: 60px;
+  height: 74px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: var(--cream-deep);
+}
+
+.checkout-page .summary-item-info {
+  flex: 1;
+}
+
+.checkout-page .summary-item-info h4 {
+  font-family: var(--display);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.checkout-page .summary-item-info .meta {
+  font-size: .7rem;
+  color: var(--taupe);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  margin: .2em 0;
+}
+
+.checkout-page .summary-item-info .price {
+  font-family: var(--display);
+  color: var(--olive-deep);
+}
+
+.checkout-page .totals {
+  margin-top: 1.2em;
+  font-size: .9rem;
+}
+
+.checkout-page .totals div {
+  display: flex;
+  justify-content: space-between;
+  padding: .4em 0;
+  color: var(--taupe);
+}
+
+.checkout-page .totals .grand {
+  font-family: var(--display);
+  font-size: 1.3rem;
+  color: var(--charcoal);
+  border-top: 1px solid var(--line);
+  margin-top: .5em;
+  padding-top: .8em;
+}
+
+.checkout-page .place-order-btn {
+  width: 100%;
+  padding: 1.05em;
+  background: var(--charcoal);
+  color: var(--cream);
+  border: none;
+  border-radius: 8px;
+  font-size: .8rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 1.4em;
+}
+
+.checkout-page .place-order-btn:hover {
+  background: var(--olive-deep);
+}
+
+.checkout-page .place-order-btn:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.checkout-page .form-msg {
+  font-size: .85rem;
+  margin-top: 1em;
+  text-align: center;
+  display: none;
+}
+
+.checkout-page .form-msg.show {
+  display: block;
+}
+
+.checkout-page .empty-state {
+  text-align: center;
+  padding: 4em 1em;
+  color: var(--taupe);
+}
+
+.checkout-page .empty-state a {
+  color: var(--olive-deep);
+  text-decoration: underline;
+}
+
+.checkout-page .field-error {
+  font-size: .74rem;
+  color: #B23A3A;
+  margin-top: .3em;
+}
+
+.checkout-page .field.has-error input {
+  border-color: #B23A3A;
+}
+
+/* ---------- UPI / GPay QR & Screenshot Panel ---------- */
+.checkout-page .upi-box {
+  background: var(--paper);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  padding: 1.35em 1.4em;
+  margin-bottom: 1.4em;
+}
+
+.checkout-page .upi-qr-row {
+  display: flex;
+  gap: 1.4em;
+  align-items: center;
+  padding-bottom: 1.2em;
+  margin-bottom: 1.2em;
+  border-bottom: 1px solid var(--line);
+}
+
+.checkout-page .upi-qr-card {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: .65em;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.checkout-page .upi-qr-card img {
+  width: 156px;
+  height: 156px;
+  display: block;
+}
+
+.checkout-page .upi-qr-card small {
+  display: block;
+  font-size: .62rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-top: .4em;
+}
+
+.checkout-page .upi-qr-info h3 {
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: .3em;
+}
+
+.checkout-page .upi-id-pill {
+  display: inline-block;
+  background: var(--cream-deep);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: .35em .7em;
+  font-size: .82rem;
+  color: var(--charcoal);
+  margin: .35em 0 .6em;
+  word-break: break-all;
+}
+
+.checkout-page .upi-qr-info p {
+  font-size: .83rem;
+  color: var(--taupe);
+  line-height: 1.55;
+}
+
+.checkout-page .upi-amount-line {
+  margin-top: .55em;
+  font-family: var(--display);
+  font-size: 1.15rem;
+  color: var(--olive-deep);
+}
+
+.checkout-page .upi-upload-row {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+.checkout-page .upi-upload-btn {
+  padding: .75em 1.2em;
+  border: 1px solid var(--charcoal);
+  background: transparent;
+  color: var(--charcoal);
+  border-radius: 8px;
+  font-family: var(--body);
+  font-size: .74rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.checkout-page .upi-upload-btn:hover {
+  background: var(--charcoal);
+  color: var(--cream);
+}
+
+.checkout-page .upi-shot-preview {
+  display: flex;
+  align-items: center;
+  gap: .8em;
+  margin-top: .75em;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .6em;
+}
+
+.checkout-page .upi-shot-preview img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+
+.checkout-page .upi-shot-preview button {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--taupe);
+  text-decoration: underline;
+  font-size: .76rem;
+  cursor: pointer;
+}
+
+.checkout-page .upi-note {
+  margin-top: .9em;
+  padding: .8em 1em;
+  background: var(--cream-deep);
+  border-radius: 8px;
+  font-size: .8rem;
+  line-height: 1.5;
+  color: var(--charcoal);
+}
+
+@media (max-width: 560px) {
+  .checkout-page .upi-qr-row {
+    flex-direction: column;
+    text-align: center;
+  }
+}
